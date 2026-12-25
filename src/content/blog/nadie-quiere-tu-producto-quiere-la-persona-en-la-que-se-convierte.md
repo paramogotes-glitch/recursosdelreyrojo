@@ -3,7 +3,7 @@ title: "Nadie quiere tu producto. Quiere la persona en la que se convierte."
 description: "En mi taller de impresión y personalización en Cuba venían clientes de dos tipos. Los que sabían lo que querían y los que no. Los que no sabían llegaban con ..."
 pubDate: 2026-06-10
 tags: ["copy", "mentalidad", "negocio"]
-draft: false
+draft: true
 ---
 En mi taller de impresión y personalización en Cuba venían clientes de dos tipos. Los que sabían lo que querían y los que no.
 

@@ -3,7 +3,7 @@ title: "Tu competencia vende más que tú con un producto mucho peor"
 description: "El mercado no evalúa tu talento. Evalúa tu mensaje. Y si lo único que ve de ti es un portfolio silencioso, lo que recibe es: \"Soy uno más\"."
 pubDate: 2026-06-23
 tags: ["copy", "negocio", "contenido"]
-draft: false
+draft: true
 ---
 
 La injusticia más rentable del mercado es esta: el que mejor comunica gana más que el que mejor trabaja.

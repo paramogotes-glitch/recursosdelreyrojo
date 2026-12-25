@@ -3,7 +3,7 @@ title: "Tu \"me gusta\" no paga facturas"
 description: "Tener 50.000 seguidores y facturar menos que un fontanero con 40 clientes recurrentes no es mala suerte — es confundir visibilidad con rentabilidad."
 pubDate: 2026-06-23
 tags: ["contenido", "copy", "negocio"]
-draft: false
+draft: true
 ---
 
 Hay gente que mide el éxito de su semana por la cantidad de corazoncitos que le dieron en un post.

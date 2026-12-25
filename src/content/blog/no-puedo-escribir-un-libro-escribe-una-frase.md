@@ -3,7 +3,7 @@ title: "—No puedo escribir un libro. —Escribe una frase."
 description: "—Quiero escribir un libro. Llevo tres años pensándolo. No sé por dónde empezar. Café. Un conocido. Profesional brillante. Paralizado. —Empieza por la primera..."
 pubDate: 2026-06-10
 tags: ["copy", "mentalidad", "negocio"]
-draft: false
+draft: true
 ---
 —Quiero escribir un libro. Llevo tres años pensándolo. No sé por dónde empezar.
 

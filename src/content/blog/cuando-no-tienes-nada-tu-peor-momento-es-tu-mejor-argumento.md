@@ -3,7 +3,7 @@ title: "Cuando no tienes nada, tu peor momento es tu mejor argumento"
 description: "Cuando llegué a Barcelona no tenía papeles. No tenía contactos. No tenía un título que valiera aquí. Mi currículum era un taller de impresión y personalizaci..."
 pubDate: 2026-06-10
 tags: ["copy", "mentalidad", "negocio"]
-draft: false
+draft: true
 ---
 Cuando llegué a Barcelona no tenía papeles. No tenía contactos. No tenía un título que valiera aquí. Mi currículum era un taller de impresión y personalización de artículos promocionales en Cuba que aquí no significaba nada para nadie.
 

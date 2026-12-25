@@ -3,7 +3,7 @@ title: "La fórmula de 3 ingredientes para que tu newsletter venda sin que te bl
 description: "Entretenimiento, contenido y promoción. Ni dos, ni una. Tres. Si solo haces una, estás perdiendo lectores o estás perdiendo dinero. Así funciona la Trinidad del email marketing."
 pubDate: 2026-06-08
 tags: ["contenido", "copy", "negocio"]
-draft: false
+draft: true
 ---
 
 La mayoría de newsletters son un cadáver. O un boletín corporativo que nadie abre, o un diario personal que a nadie le importa, o un martilleo comercial que acaba en la carpeta de spam antes del tercer envío.

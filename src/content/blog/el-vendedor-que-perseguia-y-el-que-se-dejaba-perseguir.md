@@ -3,7 +3,7 @@ title: "El vendedor que perseguía y el que se dejaba perseguir"
 description: "En mi taller de serigrafía en Cuba yo tenía un competidor. Llamémoslo Ernesto. Ernesto era buen impresor. Mejor que yo en algunas cosas. Pero tenía un proble..."
 pubDate: 2026-06-10
 tags: ["copy", "mentalidad", "negocio"]
-draft: false
+draft: true
 ---
 En mi taller de serigrafía en Cuba yo tenía un competidor. Llamémoslo Ernesto.
 

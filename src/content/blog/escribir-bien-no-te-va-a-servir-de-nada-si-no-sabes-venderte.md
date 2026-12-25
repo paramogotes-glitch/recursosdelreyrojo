@@ -3,7 +3,7 @@ title: "Escribir bien no te va a servir de nada si no sabes venderte"
 description: "Cuando yo estaba en Cuba, mi taller de impresión y personalización de artículos promocionales no creció porque yo fuera el mejor. Crecía porque yo era el que..."
 pubDate: 2026-06-10
 tags: ["copy", "mentalidad", "negocio"]
-draft: false
+draft: true
 ---
 Cuando yo estaba en Cuba, mi taller de impresión y personalización de artículos promocionales no creció porque yo fuera el mejor. Crecía porque yo era el que iba a buscar al cliente.
 

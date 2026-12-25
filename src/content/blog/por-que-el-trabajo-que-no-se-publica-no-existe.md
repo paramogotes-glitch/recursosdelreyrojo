@@ -3,7 +3,7 @@ title: "Por qué el trabajo que no se publica no existe (y el que se publica se 
 description: "El mercado no castiga la imperfección. Castiga la invisibilidad. Una historia sobre libros, talleres de serigrafía y por qué publicar imperfecto es mejor que pulir para siempre."
 pubDate: 2026-06-08
 tags: ["copy", "mentalidad", "contenido"]
-draft: false
+draft: true
 ---
 
 El mercado no castiga la imperfección. Castiga la invisibilidad.

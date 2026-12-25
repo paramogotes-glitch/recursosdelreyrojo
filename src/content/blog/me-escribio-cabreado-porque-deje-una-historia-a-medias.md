@@ -3,7 +3,7 @@ title: "Me escribió cabreado porque dejé una historia a medias"
 description: "Hace unos meses mandé un email contando una historia. La historia de un cliente que me pidió algo imposible y cómo acabó pagando el doble sin quejarse. La co..."
 pubDate: 2026-06-10
 tags: ["copy", "mentalidad", "negocio"]
-draft: false
+draft: true
 ---
 Hace unos meses mandé un email contando una historia. La historia de un cliente que me pidió algo imposible y cómo acabó pagando el doble sin quejarse. La corté justo en el momento en que el cliente iba a responder.
 

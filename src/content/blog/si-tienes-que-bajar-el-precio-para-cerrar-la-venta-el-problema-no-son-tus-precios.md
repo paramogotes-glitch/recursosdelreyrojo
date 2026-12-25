@@ -3,7 +3,7 @@ title: "Si tienes que bajar el precio para cerrar la venta, el problema no son t
 description: "Cuando un cliente te dice \"es demasiado caro\", lo que en realidad te está diciendo es: \"No he entendido por qué vale lo que vale\". Y eso se arregla con copy, no con descuentos."
 pubDate: 2026-06-23
 tags: ["copy", "negocio"]
-draft: false
+draft: true
 ---
 
 Hace dos semanas recibo un mensaje de un consultor de Barcelona que me dice, textual: "Rey, llevo tres propuestas seguidas donde el cliente me dice que le encanta mi servicio pero que es demasiado caro. ¿Debería bajar mis tarifas?"
