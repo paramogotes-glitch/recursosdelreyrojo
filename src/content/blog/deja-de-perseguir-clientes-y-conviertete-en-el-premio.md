@@ -10,11 +10,13 @@ El vendedor que persigue nunca gana. Incluso cuando cierra. El que se convierte 
 
 El vendedor tradicional tiene un guion que todos conocemos. Persigue. Insiste. Ofrece descuentos. Hace seguimiento hasta que el cliente le bloquea el correo. El comprador, mientras tanto, evalúa, compara, pospone. Y si al final compra, lo hace desde una posición de poder que ya ha detectado y que condicionará toda la relación.
 
-Cuando yo tenía el taller en Cuba, había un tipo de cliente que me llamaba tres veces antes de hacer un pedido. Quería saber qué tintas usaba, cuánto tardaba, si había hecho trabajos parecidos antes. Me entrevistaba como si él estuviera haciéndome un favor. Como si yo fuera a pedirle trabajo a él. Al principio aceptaba el juego. Hasta que un día, harto, le dije que no. Que mi taller no era para él. Que buscara a otro.
+Cuando yo tenía el taller en Cuba, había un tipo de cliente que me entrevistaba antes de cada pedido. Qué tintas usaba, cuánto tardaba, si había hecho trabajos parecidos antes. Como si él estuviera haciéndome un favor. Al principio aceptaba el juego. Hasta que empecé a decir que no.
 
-Me volvió a llamar a la semana siguiente. Esta vez sin entrevista. Sin condiciones. Hizo el pedido, pagó por adelantado y no volvió a regatear un presupuesto en los tres años siguientes.
+Algunos no volvieron. Otros sí. Y a los nuevos, muchas veces, les cobraba por adelantado.
 
-**Le había dicho que no. Y justo por eso quería comprarme más.**
+Los buenos no entrevistaban a nadie. Los de las etiquetas llamaban por teléfono, hacían el pedido y pagaban al recogerlo. Para esos encargos llegué a tener lista de espera.
+
+**Con lista de espera no se persigue a nadie.**
 
 La verdad es que la venta no va de tener el mejor argumento. Va de quién necesita a quién. O eres el que persigue, o eres el premio. Y eso no lo decide tu tarifa ni tu discurso. Lo deciden tus acciones antes de que el cliente abra la boca.
 
