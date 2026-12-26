@@ -3,7 +3,7 @@ title: "En Cuba no competía por precio. Jugaba a otro juego."
 description: "Cuando dos negocios compiten con ofertas parecidas, gana el que baja el precio. Es una carrera hacia el fondo donde nadie gana de verdad. Yo aprendí esto en ..."
 pubDate: 2026-06-10
 tags: ["copy", "mentalidad", "negocio"]
-draft: false
+draft: true
 ---
 Cuando dos negocios compiten con ofertas parecidas, gana el que baja el precio. Es una carrera hacia el fondo donde nadie gana de verdad.
 
