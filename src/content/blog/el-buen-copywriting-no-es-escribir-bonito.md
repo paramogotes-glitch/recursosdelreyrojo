@@ -3,7 +3,7 @@ title: "El buen copywriting no es escribir bonito"
 description: "Escribir bonito y escribir para vender son dos habilidades distintas. El poeta quiere que admires la frase. El copywriter quiere que hagas algo después de leerla."
 pubDate: 2026-06-23
 tags: ["copy", "negocio"]
-draft: false
+draft: true
 ---
 
 Cuando tenía mi taller de serigrafía y personalización de artículos promocionales en Cuba, antes de emigrar, escribí el texto más bonito de mi vida para un cartel que iba a poner en la puerta del negocio.
