@@ -19,7 +19,7 @@ El cliente se quedaba descolocado. Nadie le había dicho que no antes. Todos que
 
 Prefiero perder un pedido antes que entregar algo que sé que va a fallar.
 
-Eso no me hacía perder clientes. Me los ganaba para siempre. Volvían. Me recomendaban. Se convertían en clientes fijos durante años. Todo porque un día les dije que no.
+A algunos los perdí. Otros volvieron, y encima me recomendaban. Todo porque un día les dije que no.
 
 Y no, no estoy diciendo que rechazar clientes sea una estrategia de marketing. No es un truco. Es una consecuencia de la integridad. Pero resulta que la integridad tiene un efecto secundario: **vende.**
 
