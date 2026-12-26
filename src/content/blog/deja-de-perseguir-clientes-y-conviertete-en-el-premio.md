@@ -10,7 +10,7 @@ El vendedor que persigue nunca gana. Incluso cuando cierra. El que se convierte 
 
 El vendedor tradicional tiene un guion que todos conocemos. Persigue. Insiste. Ofrece descuentos. Hace seguimiento hasta que el cliente le bloquea el correo. El comprador, mientras tanto, evalúa, compara, pospone. Y si al final compra, lo hace desde una posición de poder que ya ha detectado y que condicionará toda la relación.
 
-Cuando yo tenía el taller en Cuba, había un tipo de cliente que me entrevistaba antes de cada pedido. Qué tintas usaba, cuánto tardaba, si había hecho trabajos parecidos antes. Como si él estuviera haciéndome un favor. Al principio aceptaba el juego. Hasta que empecé a decir que no.
+A mi taller de Cuba llegaba un tipo de cliente que me entrevistaba antes de cada pedido. Qué tintas usaba, cuánto tardaba, si había hecho trabajos parecidos antes. Como si él estuviera haciéndome un favor. Al principio aceptaba el juego. Hasta que empecé a decir que no.
 
 Algunos no volvieron. Otros sí. Y a los nuevos, muchas veces, les cobraba por adelantado.
 

@@ -22,7 +22,7 @@ Ojito con esto: el problema no es solo que cobres poco. Es lo que ese precio dic
 
 **Ningún comprador con criterio quiere trabajar con alguien así.** Prefiere pagar el doble a quien se mantiene firme sin pestañear. La firmeza en el precio es la prueba de que otros ya han pagado esa cifra antes que él.
 
-Cuando yo tenía el taller en Cuba, los clientes que me regateaban el presupuesto de las etiquetas eran siempre los mismos que luego me llamaban seis veces al día para "ver cómo iba el pedido." Los que pagaban sin rechistar ni miraban la cifra. Y justo esos eran los que volvían, encargo tras encargo.
+Yo imprimía etiquetas para botellas de vino en Cuba. Los que me regateaban el presupuesto eran siempre los mismos que luego me llamaban seis veces al día para "ver cómo iba el pedido." Los que pagaban sin rechistar ni miraban la cifra. Y justo esos eran los que volvían, encargo tras encargo.
 
 No es casualidad.
 

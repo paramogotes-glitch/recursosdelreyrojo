@@ -1,11 +1,11 @@
 ﻿---
 title: "Decirle al cliente que NO compre"
-description: "Cuando yo tenía el taller de impresión de artículos promocionales en Cuba, a veces venía un cliente pidiendo algo que yo sabía que no le iba a funcionar. Un ..."
+description: "A veces entraba un cliente en mi taller pidiendo algo que yo sabía que no le iba a funcionar. Y yo le decía que no. A algunos los perdí. Otros volvieron."
 pubDate: 2026-06-10
 tags: ["copy", "mentalidad", "negocio"]
 draft: false
 ---
-Cuando yo tenía el taller de impresión de artículos promocionales en Cuba, a veces venía un cliente pidiendo algo que yo sabía que no le iba a funcionar.
+A veces entraba un cliente en mi taller de impresión, allá en Cuba, pidiendo algo que yo sabía que no le iba a funcionar.
 
 Un tipo de papel que no aguantaba la tirada.
 

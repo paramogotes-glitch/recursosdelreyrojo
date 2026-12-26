@@ -22,7 +22,7 @@ El que se asusta se ha descalificado solo. Sin que tengas que rechazarlo ni dar 
 
 Atiende, que aquí viene lo bueno. Hay una prueba de fuego infalible: **la tarea.** Antes de la siguiente reunión le pides algo concreto. "Consígueme los datos de conversión del último trimestre desglosados por canal." El que no lo hace no tiene poder real o no tiene interés real. En ambos casos te has ahorrado semanas de seguimiento estéril. El que lo hace con creces es tu aliado. **El que ejecuta antes de comprar es el que ejecutará después.**
 
-Cuando yo tenía el taller en Cuba, esto era automático. El cliente que llegaba con el diseño listo, los colores decididos y la fecha de entrega en la cabeza era el que pagaba sin rechistar. El que venía a "hablar" y a "ver posibilidades" se entretenía una tarde entera y no aparecía más. En tres minutos ya sabías cuál era cuál. Al primero le daba presupuesto en el acto. Al segundo le decía que estaba lleno hasta el mes siguiente. Si de verdad le interesaba, volvía. Si no, me había ahorrado dos horas.
+En un taller de serigrafía esto se ve enseguida. Yo tuve uno en Cuba. El cliente que llegaba con el diseño listo, los colores decididos y la fecha de entrega en la cabeza era el que pagaba sin rechistar. El que venía a "hablar" y a "ver posibilidades" se entretenía una tarde entera y no aparecía más. En tres minutos ya sabías cuál era cuál. Al primero le daba presupuesto en el acto. Al segundo le decía que estaba lleno hasta el mes siguiente. Si de verdad le interesaba, volvía. Si no, me había ahorrado dos horas.
 
 **Es mejor no tener a nadie dentro que tener al que no puede mover un dedo.**
 
