@@ -15,20 +15,14 @@ Un plazo de entrega que era físicamente imposible.
 
 Y yo le decía que no.
 
-El cliente se quedaba descolocado. Nadie le había dicho que no antes. Todos querían su dinero. Todos le decían que sí a todo con tal de facturar. Yo le estaba diciendo que su dinero, en este caso concreto, no me servía.
+El cliente se quedaba descolocado. Lo normal es que te digan que sí a todo con tal de facturar. Y yo le estaba diciendo que su dinero, en este caso concreto, no me servía.
 
-Prefiero perder un pedido antes que entregar algo que sé que va a fallar.
+Algunos volvían, y encima me recomendaban.
 
-A algunos los perdí. Otros volvieron, y encima me recomendaban. Todo porque un día les dije que no.
+Te cuento esto porque en copywriting se hace a propósito. Es una técnica: en la carta de ventas dices para quién NO es el producto antes de decir para quién es. Y **vende**, porque el lector se fía más de ti que del que promete servir a todo el mundo. Deja de preguntarse si lo vas a engañar y empieza a preguntarse si aquello es para él.
 
-Y no, no estoy diciendo que rechazar clientes sea una estrategia de marketing. No es un truco. Es una consecuencia de la integridad. Pero resulta que la integridad tiene un efecto secundario: **vende.**
+Eso sí, el "no" tiene que ir en serio. Si escribes "esto no es para ti si solo buscas precio" y luego le haces descuento al primero que te lo pide, lo tuyo es un cartel en la puerta. Nada más.
 
-En copywriting funciona igual. Una carta de ventas que admite para quién NO es el producto genera más confianza que una que promete servir a todo el mundo. Decir "esto no es para ti si…" antes de decir "esto es para ti si…" invierte la carga de la prueba. El lector deja de preguntarse si lo van a engañar y empieza a preguntarse si él califica.
+Un "no" que no te cuesta dinero no vale nada.
 
-Y cuando alguien se pregunta si califica, ya ha decidido que quiere.
-
-El "no" es la prueba de que tu "sí" no es para cualquiera.
-
-Y lo que no es para cualquiera vale más.
-
-Pues eso.
+A mí me costó clientes. Aun así, prefiero perder un pedido antes que entregar algo que sé que va a fallar.
