@@ -10,7 +10,7 @@ Hay un espécimen que te dice que está "muy interesado" en trabajar contigo. Te
 
 En inglés los llaman *talkers*. En castellano de andar por casa: vampiros de tiempo.
 
-El problema no es que no compren. El problema es que se parecen muchísimo a un cliente real. Hasta que miras la facturación y te das cuenta de que llevas tres cafés, cinco correos y dos llamadas con alguien que no tiene poder de decisión ni intención de hacer nada. **Son encantadores. Y son peligrosos.** Porque cada hora que pasas con uno de ellos es una hora que no pasas con alguien que sí te iba a pagar.
+Que no compren sería lo de menos. Lo malo es que se parecen muchísimo a un cliente real. Hasta que miras la facturación y te das cuenta de que llevas tres cafés, cinco correos y dos llamadas con alguien que no tiene poder de decisión ni intención de hacer nada. **Son encantadores. Y son peligrosos.** Porque cada hora que pasas con uno de ellos es una hora que no pasas con alguien que sí te iba a pagar.
 
 El cliente que de verdad te conviene es el opuesto. Te pone pegas, pero pegas concretas. Te hace preguntas incómodas sobre implementación. No necesita tres reuniones para saber si le interesas. **No busca una conversación interesante. Busca un resultado.** Y eso se nota a los cinco minutos.
 

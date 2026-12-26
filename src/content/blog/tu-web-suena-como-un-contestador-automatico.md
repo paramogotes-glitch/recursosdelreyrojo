@@ -16,7 +16,7 @@ La verdad es que esa frase podría ser de cualquier empresa del mundo. Una gesto
 
 Y lo peor es que hay webs enteras escritas así. Páginas de inicio que suenan como si las hubiera redactado el mismo robot aburrido que genera las respuestas del contestador automático de Movistar. "Su llamada es muy importante para nosotros." Sí, claro. Tan importante que llevo 40 minutos escuchando la misma melodía.
 
-El problema no es que estas empresas sean malas. Muchas son buenísimas. El problema es que hablan como si fueran malas. Hablan como todo el mundo. Y cuando hablas como todo el mundo, el mercado te trata como a uno más.
+Y muchas de esas empresas son buenísimas. Pero hablan como si fueran malas. Hablan como todo el mundo. Y cuando hablas como todo el mundo, el mercado te trata como a uno más.
 
 Atiende, porque esto tiene una explicación concreta.
 
